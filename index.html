@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="theme-color" content="#ff6b9d">
+  <title>Happy Birthday Dimple 💖</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="hearts-container" aria-hidden="true"></div>
+
+  <header class="hero">
+    <div class="hero-content">
+      <p class="hero-badge">✨ A Special Gift Just For You ✨</p>
+      <h1 class="hero-title">Happy Birthday Dimple 💖</h1>
+      <p class="hero-subtitle">Made with endless love by Saurav ❤️</p>
+      <button id="music-toggle" class="music-btn" aria-label="Toggle background music">
+        <span class="music-icon">🎵</span>
+        <span class="music-text">Play Our Song</span>
+      </button>
+    </div>
+    <div class="hero-scroll-hint">Scroll for love ↓</div>
+  </header>
+
+  <main>
+    <section id="memories" class="section">
+      <div class="section-header">
+        <h2 class="section-title">Our Memories 💕</h2>
+        <p class="section-desc">Every picture tells a story of us — click to relive the moment</p>
+      </div>
+      <div class="gallery" id="gallery">
+        <article class="gallery-card" data-index="0">
+          <div class="card-image-wrap">
+            <img src="images/celebration.jpg" alt="Dimple in traditional celebration attire" loading="lazy">
+            <div class="card-overlay"><span>View ✨</span></div>
+          </div>
+          <p class="card-note">Your smile shines brighter than any celebration. Happy Birthday, my queen! 👑💖</p>
+        </article>
+
+        <article class="gallery-card" data-index="1">
+          <div class="card-image-wrap">
+            <img src="images/cafe-selfie.jpg" alt="Saurav and Dimple selfie at a cafe" loading="lazy">
+            <div class="card-overlay"><span>View ✨</span></div>
+          </div>
+          <p class="card-note">Every moment with you feels magical ✨</p>
+        </article>
+
+        <article class="gallery-card" data-index="2">
+          <div class="card-image-wrap">
+            <img src="images/gentry-roasters.png" alt="Romantic moment at The Gentry Roasters" loading="lazy">
+            <div class="card-overlay"><span>View ✨</span></div>
+          </div>
+          <p class="card-note">You are my forever love ❤️</p>
+        </article>
+
+        <article class="gallery-card" data-index="3">
+          <div class="card-image-wrap">
+            <img src="images/park-walk.png" alt="Walking hand in hand in the park" loading="lazy">
+            <div class="card-overlay"><span>View ✨</span></div>
+          </div>
+          <p class="card-note">Walking through life with you is my greatest adventure 🌸</p>
+        </article>
+
+        <article class="gallery-card" data-index="4">
+          <div class="card-image-wrap">
+            <img src="images/cafe-moment.png" alt="Cozy cafe moment together" loading="lazy">
+            <div class="card-overlay"><span>View ✨</span></div>
+          </div>
+          <p class="card-note">You are my happiness and peace 🌸</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="love-notes" class="section">
+      <div class="section-header">
+        <h2 class="section-title">Love Notes 💌</h2>
+        <p class="section-desc">Words from my heart, written just for you</p>
+      </div>
+      <div class="notes-grid">
+        <div class="note-card">
+          <span class="note-icon">💕</span>
+          <p>From the moment I met you, my world became more beautiful. You are the reason I believe in love.</p>
+        </div>
+        <div class="note-card">
+          <span class="note-icon">🌹</span>
+          <p>Your laugh is my favorite sound, your smile my favorite sight, and your heart my forever home.</p>
+        </div>
+        <div class="note-card">
+          <span class="note-icon">✨</span>
+          <p>On your special day, I want you to know — you deserve all the happiness, love, and magic in the world.</p>
+        </div>
+        <div class="note-card">
+          <span class="note-icon">👑</span>
+          <p>Happy Birthday, Dimple. You are not just my love — you are my best friend, my dream, and my everything.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="special-moments" class="section">
+      <div class="section-header">
+        <h2 class="section-title">Special Moments 🌹</h2>
+        <p class="section-desc">A slideshow of our most cherished memories</p>
+      </div>
+      <div class="slideshow-container">
+        <div class="slideshow-frame">
+          <img id="slideshow-img" src="images/celebration.jpg" alt="Special moment slideshow">
+          <p id="slideshow-caption" class="slideshow-caption">Your smile shines brighter than any celebration. Happy Birthday, my queen! 👑💖</p>
+        </div>
+        <div class="slideshow-controls">
+          <button id="slideshow-prev" class="slideshow-btn" aria-label="Previous image">‹</button>
+          <div id="slideshow-dots" class="slideshow-dots"></div>
+          <button id="slideshow-next" class="slideshow-btn" aria-label="Next image">›</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-message">Forever yours,</p>
+    <p class="footer-name">Saurav ❤️</p>
+    <p class="footer-date">With all my love, on your special day 🎂</p>
+  </footer>
+
+  <!-- Fullscreen Modal -->
+  <div id="modal" class="modal" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+    <div class="modal-backdrop"></div>
+    <div class="modal-content">
+      <button id="modal-close" class="modal-close" aria-label="Close">&times;</button>
+      <button id="modal-prev" class="modal-nav modal-prev" aria-label="Previous">‹</button>
+      <img id="modal-img" src="" alt="">
+      <button id="modal-next" class="modal-nav modal-next" aria-label="Next">›</button>
+      <p id="modal-caption" class="modal-caption"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
